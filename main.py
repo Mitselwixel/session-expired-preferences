@@ -1,3 +1,12 @@
+"""Session expired: a polite notice that contradicts itself.
+
+The first two sentences copy the standard login-wall wording exactly,
+so the third can undercut it: preferences were saved, including the
+preference not to be logged out. The humor depends on that deadpan
+order -- reassurance first, self-own last -- and on never naming a
+product, since every reader has met this dialog somewhere.
+"""
+
 import os
 
 ENTRY = (
